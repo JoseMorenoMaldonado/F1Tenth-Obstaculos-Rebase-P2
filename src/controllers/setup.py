@@ -26,6 +26,8 @@ setup(
             'purepursuit_node = controllers.purepursuit_node:main',
             'rrt_node = controllers.rrt_node:main',
             'mpc_node = controllers.mpc_node:main',
+	    'gap_follow = controllers.gap_follow:main',
+            'opp_follow = controllers.opp_follow:main',
         ],
     },
 )

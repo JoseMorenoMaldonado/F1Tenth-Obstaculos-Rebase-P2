@@ -42,21 +42,21 @@ bridge:
     scan_beams: 1080
 
     # map parameters
-    map_path: '/home/your_user/F1Tenth-Repository/src/f1tenth_gym_ros/maps/levine'
+    map_path: '/home/jose/sim_ws/src/F1Tenth-Repository/src/f1tenth_gym_ros/maps/Zandvoort_obs_map'
     map_img_ext: '.png'
 
     # opponent parameters
-    num_agent: 1
+    num_agent: 2
 
     # ego starting pose on map
     sx: 0.0
     sy: 0.0
-    stheta: 0.0
+    stheta: 1.3655
 
     # opp starting pose on map
-    sx1: 9.5
-    sy1: 8.5
-    stheta1: 3.14
+    sx1: 1.215
+    sy1: 4.854
+    stheta1: 1.3655
 
     # teleop
     kb_teleop: True
