@@ -82,7 +82,7 @@ source install/setup.bash
 ## 5. Evidencias de Validación
 
 ### Demostración en Simulación (10 Vueltas + Evasión + Rebase)
-![Demostración Obstáculos y Rebase](media/demo_obstaculos_rebase.gif)
+https://youtu.be/qV-36wi6iNI
  
 ### Telemetria
 https://espolec-my.sharepoint.com/:u:/r/personal/josaumor_espol_edu_ec/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fjosaumor%5Fespol%5Fedu%5Fec%2FDocuments%2Ftelemetria%5Fparte2%2Ecsv%2Ezip&parent=%2Fpersonal%2Fjosaumor%5Fespol%5Fedu%5Fec%2FDocuments&share=cQr9frRsq0%5FgR6JontkMzACSEgUCim4E2hgo%5FU80tQUMWa2obQ
